@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T10:05:38.704Z",
+  "lastUpdated": "2026-12-03T14:28:12.831Z",
   "warnings": [
     {
       "district": "ALAPPUZHA  ",
@@ -55,10 +55,6 @@
     },
     {
       "district": "WAYANAD  ",
-      "color": "Yellow"
-    },
-    {
-      "district": "LAKSHADWEEP  ",
       "color": "Yellow"
     }
   ]
